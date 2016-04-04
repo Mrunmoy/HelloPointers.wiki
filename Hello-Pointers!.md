@@ -3,7 +3,7 @@
 ## This project explains the use of pointers in C.  
 
 
-1. ###*basic_pointers.c*   
+###*basic_pointers.c*   
 In this file we define four functions to demonstrate the use of pointers:-  
 * `GetIntFromVar()`
    This function shows that when a variable is passed __by-value__ to a function, a __copy__ of it's __value__ is created in the called function's input parameter.
