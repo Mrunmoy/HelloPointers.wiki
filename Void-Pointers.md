@@ -16,7 +16,7 @@ We could define each of the arithmetic functions of the following type:-
 
 `void (*func)(void *a, void *b, DataType_t dtype, void *result)`
 
-Now, we can pass any data type as void pointers and pass the enum to indicate which datatype we are passing to the function, switch on the datatype to act on the input parameters depending upon their type and finally return the result as a void pointer.
+Now, we can pass any data type as void pointers and pass the enum to indicate which datatype we are passing to the function, switch on the datatype to act on the input parameters depending upon their type and finally return the result as a void pointer. The Add function is given below as an example.
 ```
 static int Add(void *a, void *b, DataType_t dtype, void *result)
 {
@@ -33,8 +33,17 @@ static int Add(void *a, void *b, DataType_t dtype, void *result)
             break;
 
             default:
-	    printf("unknown datatype\n");
+	        printf("unknown datatype\n");
             break;
         }
 }
 ```
+You can call the Calculate function as follows:-
+```
+int a = 6;
+int b = 3;
+int result;
+Calculate[ADD]((void *)&a, (void *)&b, TYPE_INT, (void *)&result);
+```
+
+
