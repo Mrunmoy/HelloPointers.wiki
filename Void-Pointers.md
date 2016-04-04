@@ -12,4 +12,9 @@ We could define another enum called DataType_t as
 `    TYPE_MAX`   
 `}DataType_t ;`   
 
+We could define each of the arithmetic functions of the following type:-
+
+`void (*func)(void *a, void *b, DataType_t type, void *result)`
+
+Now, we can pass any data type as void pointers and pass the enum to indicate which datatype we are passing to the function, switch on the datatype to act on the input parameters depending upon their type and finally return the result as a void pointer.
 
