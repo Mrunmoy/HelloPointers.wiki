@@ -2,6 +2,7 @@
 
 ## This project explains the use of pointers in C.  
 
+Let us go file by file:-
 
 ###*basic_pointers.c*   
 In this file we define four functions to demonstrate the use of pointers:-  
