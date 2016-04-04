@@ -1,0 +1,15 @@
+`void` pointers are often used in various applications for the purpose of passing data between functions. The usage can be understood/visualized if we consider an array of function pointers, all having the same input parameters but want to operate differently on the input parameters.
+
+Let's take the same example as our [array of function pointers](https://github.com/Mrunmoy/HelloPointers/wiki/Arrays-and-Function-Pointers) program which we described earlier.
+
+In the earlier case, all the arithmetic functions accept only integers. What if we want them to accept any type and operate depending upon the type and return the result depending upon the input parameters type?
+
+We could define another enum called DataType_t as
+`typedef enum DataType_t`
+`{`
+    `TYPE_INT=0,`
+    `TYPE_FLOAT,`
+    `TYPE_MAX`
+`}DataType_t ;`
+
+
