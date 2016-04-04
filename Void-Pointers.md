@@ -7,9 +7,9 @@ In the earlier case, all the arithmetic functions accept only integers. What if 
 We could define another enum called DataType_t as   
 `typedef enum DataType_t`   
 `{`   
-    `TYPE_INT=0,`   
-    `TYPE_FLOAT,`   
-    `TYPE_MAX`   
+`    TYPE_INT=0,`   
+`    TYPE_FLOAT,`   
+`    TYPE_MAX`   
 `}DataType_t ;`   
 
 
