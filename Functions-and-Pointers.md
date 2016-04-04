@@ -1,6 +1,9 @@
 Pointers can not only point to data type objects, they can point to functions too!
 
-In this file, we define a Function called `TestFunction()' which accepts two integer parameters and returns the sum of those two as an integer result.
+A function pointer is defined as   
+`<return-type> (*<function-pointer name>)(<input parameters....>)`
+
+In this file, we define a function called `TestFunction()' which accepts two integer parameters and returns the sum of those two as an integer result.
 
 We have two functions to demonstrate the use of pointers to functions:-
 
