@@ -1,0 +1,1 @@
+This file explains about arrays and pointers
