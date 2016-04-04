@@ -22,8 +22,19 @@ static int Add(void *a, void *b, DataType_t dtype, void *result)
 {
         switch(dtype)
         {
+            case TYPE_INT:
+	    printf("%s(%d,%d)\n", __FUNCTION__, a, b);
+	    *((int *)result) =  *((int *)a) + *((int *)b);
+            break;
+
+            case TYPE_FLOAT:
+	    printf("%s(%d,%d)\n", __FUNCTION__, a, b);
+	    *((float *)result) =  *((float *)a) + *((float *)b);
+            break;
+
+            default:
+	    printf("unknown datatype\n");
+            break;
         }
-	printf("%s(%d,%d)\n", __FUNCTION__, a, b);
-	return (a+b);
 }
 ```
