@@ -15,7 +15,7 @@ typedef enum DataType_t
 ```
 We could define each of the arithmetic functions of the following type:-
 
-`void (*func)(void *a, void *b, DataType_t dtype, void *result)`
+`static void (*Calculate[MAX_FUNCTIONS])(void *a, void *b, DataType_t dtype, void *result)`
 
 Now, we can pass any data type as void pointers and pass the enum to indicate which datatype we are passing to the function, switch on the datatype to act on the input parameters depending upon their type and finally return the result as a void pointer. The Add function is given below as an example.
 ```
